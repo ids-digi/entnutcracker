@@ -1,8 +1,8 @@
 const data = {
-    "url": "your-url-here",
-    "slug": "Story slug",
+    "url": "iu-nutcracker-ballet-bloomington",
+    "slug": "Ballet dancer",
     "headline": "He dreamed of dancing en pointe. Now he stars in ‘The Nutcracker’",
-    "title": "Buildout Template",
+    "title": "Ballet dancer",
     "pub_date": "Dec. 17, 2026",
     "bylines": {
         "By": {
