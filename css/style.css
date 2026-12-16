@@ -125,6 +125,19 @@ No media query for `xs` since this is the default */
     content: 'M';
     color: black;
   }
+
+  .snow {
+    height: 100vh;
+    overflow: hidden;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+  }
+
+  .snow-header {
+    display: none;
+  }
 }
 
 /* Large devices (desktops, 992px and up) */
@@ -151,13 +164,10 @@ No media query for `xs` since this is the default */
 }
 
 /* SNOW */
-.snow {
-  height: 100vh;
-  overflow: hidden;
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100vw;
+.snow-header {
+    height: 100vh;
+    overflow: hidden;
+    width: 100vw;
 }
 
 .snowflake {
