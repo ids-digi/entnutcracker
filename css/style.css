@@ -16,11 +16,11 @@
 header {
   /* add header image below */
   /* can use a file path before the photo is uploaded to ceo */
-  background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.0)), url('https://s3.amazonaws.com/snwceomedia/ids/fae658ec-04af-4af2-9c5f-17b3b5536032.original.jpg');
+  background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.0)), url('https://s3.amazonaws.com/snwceomedia/ids/ca19c057-a4f9-424e-9131-e5e9d34293cb.original.jpg');
   background-repeat: no-repeat;
   background-size: cover;
   /* adjusts image placement, can also be set as percentages (ex. 50% 50%) */
-  background-position: 32% center;
+  background-position: 27% center;
 }
 
 /* 
@@ -125,6 +125,19 @@ No media query for `xs` since this is the default */
     content: 'M';
     color: black;
   }
+
+  .snow {
+    height: 100vh;
+    overflow: hidden;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+  }
+
+  .snow-header {
+    display: none;
+  }
 }
 
 /* Large devices (desktops, 992px and up) */
@@ -151,14 +164,10 @@ No media query for `xs` since this is the default */
 }
 
 /* SNOW */
-.snow {
-  height: 100vh;
-  overflow: hidden;
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100vw;
-  pointer-events: none;
+.snow-header {
+    height: 100vh;
+    overflow: hidden;
+    width: 100vw;
 }
 
 .snowflake {

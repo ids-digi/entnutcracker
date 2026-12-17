@@ -1,8 +1,8 @@
 const data = {
-    "url": "your-url-here",
-    "slug": "Story slug",
+    "url": "iu-nutcracker-ballet-bloomington",
+    "slug": "Ballet dancer",
     "headline": "He dreamed of dancing en pointe. Now he stars in ‘The Nutcracker’",
-    "title": "Buildout Template",
+    "title": "Ballet dancer",
     "pub_date": "Dec. 17, 2026",
     "bylines": {
         "By": {
@@ -12,12 +12,17 @@ const data = {
             "pfp": "https://s3.amazonaws.com/snwceomedia/ids/825f1e89-602c-4db3-b910-f682299c50d5.original.jpg",
             "bio": "Ursula has worked at the IDS since 2024 for the arts desk."
         },
-        "Photos by": {
-            "name": "Natalia Nelson",
-            "email": "nelsonnb@iu.edu",
-            "pfp": "https://s3.amazonaws.com/snwceomedia/ids/62461a4c-7e6f-4ec8-8d2f-65011ee5c6c0.original.jpg",
-            "bio": "Natalia has worked at the IDS since 2024 and is an enterprise editor."
-        },
+        "Photos by": [
+            {
+                "name": "Natalia Nelson",
+                "email": "nelsonnb@iu.edu",
+                "pfp": "https://s3.amazonaws.com/snwceomedia/ids/62461a4c-7e6f-4ec8-8d2f-65011ee5c6c0.original.jpg",
+                "bio": "Natalia has worked at the IDS since 2024 and is an enterprise editor."
+            },
+            {
+                "name": "Ursula Stickelmaier"
+            }
+        ],
         "Design and development by": {
             "name": "Lillie Donato",
             "email": "mdonato@iu.edu",
